@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claims-risk"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["pandas", "numpy", "matplotlib", "scipy", "scikit-learn", "lightgbm", "joblib"]
+
+[project.optional-dependencies]
+serve = ["fastapi", "uvicorn"]
+dev = ["pytest", "fastapi", "uvicorn", "httpx"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

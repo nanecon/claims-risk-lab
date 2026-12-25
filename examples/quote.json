@@ -1,0 +1,11 @@
+{
+  "level": 50000,
+  "load": 0.25,
+  "members": [
+    {"age": 28, "sex": "male", "total_spending": 200},
+    {"age": 45, "sex": "female", "total_spending": 6500, "drug_spending": 1200,
+     "office_visits": 8, "hypertension": true},
+    {"age": 60, "sex": "female", "total_spending": 90000, "drug_spending": 30000,
+     "office_visits": 25, "hospital_stays": 2, "diabetes": true, "fair_or_poor_health": true}
+  ]
+}

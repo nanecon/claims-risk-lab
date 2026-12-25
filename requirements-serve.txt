@@ -1,0 +1,10 @@
+# pinned for the Docker image
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+lightgbm==4.7.0
+joblib==1.6.0
+matplotlib==3.10.9
+fastapi==0.162.5
+uvicorn==0.54.0
